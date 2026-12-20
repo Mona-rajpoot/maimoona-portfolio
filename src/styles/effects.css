@@ -1,0 +1,58 @@
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+@keyframes orbit-spin {
+  to { transform: rotate(360deg); }
+}
+
+.orbit-spin {
+  animation: orbit-spin 14s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-slow,
+  .orbit-spin { animation: none; }
+}
+
+/* Cards: cursor ke saath sunehri roshni */
+.spotlight {
+  transition: box-shadow 0.3s;
+}
+
+.spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(230 184 92 / 0.14),
+    transparent 45%
+  );
+}
+
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+.spotlight:hover {
+  box-shadow: 0 0 36px rgb(230 184 92 / 0.08);
+}
+
+/* Gold buttons aur links: hover par halka glow */
+.bg-electric:where(a, button) {
+  transition: box-shadow 0.3s, filter 0.2s;
+}
+
+.bg-electric:where(a, button):hover {
+  box-shadow: 0 0 22px var(--accent-glow);
+}

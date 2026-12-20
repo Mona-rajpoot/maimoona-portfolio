@@ -1,0 +1,25 @@
+:root {
+  --bg: #1A1F2B;
+  --surface: #3D4451;
+  --text: #F6F1F5;
+  --accent: #E6B85C;
+  --accent-text: #EFC878; /* chhote text aur hover ke liye thoda halka gold */
+  --accent-glow: rgb(230 184 92 / 0.35);
+}
+
+@theme inline {
+  --color-navy: var(--bg);
+  --color-midnight: var(--surface);
+  --color-royal: var(--surface);
+  --color-electric: var(--accent);
+  --color-lavender: var(--text);
+  --color-soft: var(--text);
+  --color-cloud: var(--text);
+  --color-accent-text: var(--accent-text);
+}
+
+@theme {
+  --font-heading: "Fraunces Variable", serif;
+  --font-body: "Geist Variable", sans-serif;
+  --font-tagline: "Playfair Display", serif;
+}
