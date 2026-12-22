@@ -17,5 +17,6 @@ export const contact = {
   youtube: '',
   x: '',
   location: 'Lahore, Pakistan',
+  whatsapp: '923244791325',
 availability: '', // e.g. 'Open to internships and entry-level data roles'
 }

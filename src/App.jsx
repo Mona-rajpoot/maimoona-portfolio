@@ -9,6 +9,8 @@ import SkillsPage from './pages/SkillsPage'
 import ContactPage from './pages/ContactPage'
 import BlogPage from './pages/BlogPage'
 import ErrorBoundary from './components/layout/ErrorBoundary'
+import RobotAssistant from './components/robot/RobotAssistant'
+import WhatsAppButton from './components/robot/WhatsAppButton'
 
 function TestPage({ title }) {
   return (
@@ -35,6 +37,8 @@ export default function App() {
       </Routes>
       </ErrorBoundary>
       <Footer />
+      <RobotAssistant />
+      <WhatsAppButton />
     </BrowserRouter>
     
   )
