@@ -9,7 +9,7 @@ export default function Footer() {
           <Link to="/" className="font-heading text-xl text-cloud">
             DS
           </Link>
-          <span>Built with React + Vite</span>
+          
         </div>
         <p>© {new Date().getFullYear()} Maimoona | Data Scientist</p>
         <SocialLinks />

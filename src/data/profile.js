@@ -2,7 +2,7 @@ export const profile = {
   name: 'Maimoona',
   title: 'Data Scientist',
   tagline: 'Turning Data into Insights, Ideas into Impact.',
-  resume: '/resume.pdf',
+  resume: '/Resume.pdf',
 }
 
 export const stats = [
